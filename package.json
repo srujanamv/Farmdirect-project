@@ -1,0 +1,16 @@
+{
+  "name": "farmdirect",
+  "version": "2.0.0",
+  "description": "FarmDirect – National Hackathon Edition Farmer-to-Customer Direct Marketplace (MERN Stack)",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently -n \"SERVER,CLIENT\" -c \"green,cyan\" \"npm --prefix server run dev\" \"npm --prefix client run dev\"",
+    "start": "npm --prefix server start",
+    "install-all": "npm install && npm --prefix client install && npm --prefix server install",
+    "build": "npm --prefix client run build",
+    "seed": "npm --prefix server run seed"
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.1"
+  }
+}

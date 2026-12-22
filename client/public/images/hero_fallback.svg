@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <rect width="800" height="500" fill="#e9f5ee"/>
+  <circle cx="640" cy="110" r="65" fill="#fde68a"/>
+  <path d="M0 360 Q220 290 420 350 T800 330 L800 500 L0 500 Z" fill="#52b788"/>
+  <path d="M0 410 Q250 355 520 405 T800 390 L800 500 L0 500 Z" fill="#2d6a4f"/>
+  <text x="50%" y="48%" dominant-baseline="middle" text-anchor="middle" fill="#1b4332" font-family="sans-serif" font-size="30" font-weight="700">FarmDirect Fresh Harvest</text>
+</svg>
